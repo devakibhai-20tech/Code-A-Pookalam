@@ -70,14 +70,14 @@ Share your forked repository link with the organizers by **August 31, 2026**!
 **Once you fork this repository, replace this entire README.md with the following format:**
 
 ```markdown
-# 🌸 [Your Name]'s Pookalam 2026 🌸
+# 🌸 Devakibhai's Pookalam 2026 🌸
 
 ## 👨‍💻 About Me
 - **Name:** Devakibhai B Pillai 
 - **Branch:** computer science engineering 
 - **Semester:** first semester 
 - **Contact Number:** 9074985753
-- **Programming Language Used:** html
+- **Programming Language Used:** html and css
 
 ## 🎨 My Pookalam
 
