@@ -73,24 +73,30 @@ Share your forked repository link with the organizers by **August 31, 2026**!
 # 🌸 [Your Name]'s Pookalam 2026 🌸
 
 ## 👨‍💻 About Me
-- **Name:** [Your Full Name]
-- **Branch:** [Your Branch]
-- **Semester:** [Your Semester]
-- **Contact Number:** [Your Contact Number]
-- **Programming Language Used:** [Language]
+- **Name:** Devakibhai B Pillai 
+- **Branch:** computer science engineering 
+- **Semester:** first semester 
+- **Contact Number:** 9074985753
+- **Programming Language Used:** HTML 
 
 ## 🎨 My Pookalam
 
 ### Description
-[Write a brief description of your Pookalam design, inspiration, or the approach you took]
+colorful traditional Kerala Pookalam recreated digitally using HTML, CSS and JavaScript instead of real flower petals.
 
 ### Preview
-![My Pookalam](output/pookalam-preview.png)
-*Add more images if you have multiple views or animations*
+ 
+<img width="1272" height="1498" alt="8092" src="https://github.com/user-attachments/assets/d70bed52-3afe-494a-9216-f8d8b7ed1257" />
+<img width="1272" height="2772" alt="8093" src="https://github.com/user-attachments/assets/24fb6281-b713-4deb-8ade-6b1db4ee56ec" />
+<img width="1272" height="1498" alt="8092" src="https://github.com/user-attachments/assets/7545c580-5889-42a4-83f0-dfade51344e4" />
+
+
+
+
 
 ### Features
-- [Feature 1 - e.g., "Colorful geometric patterns"]
-- [Feature 2 - e.g., "Interactive elements"]
+colorful
+geometric 
 
 ## 🚀 How to Run
 
@@ -103,11 +109,10 @@ pip install matplotlib turtle numpy
 
 ### Running the Code
 ```bash
-# Add your specific run commands here
-python pookalam.py
-# or
+
+
 open index.html
-# or your specific instructions
+
 ```
 
 ## 📁 File Structure
