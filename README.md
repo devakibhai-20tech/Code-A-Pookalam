@@ -73,24 +73,27 @@ Share your forked repository link with the organizers by **August 31, 2026**!
 # 🌸 [Your Name]'s Pookalam 2026 🌸
 
 ## 👨‍💻 About Me
-- **Name:** [Your Full Name]
-- **Branch:** [Your Branch]
-- **Semester:** [Your Semester]
-- **Contact Number:** [Your Contact Number]
-- **Programming Language Used:** [Language]
+- **Name:** Devakibhai B Pillai 
+- **Branch:** computer science engineering 
+- **Semester:** first semester 
+- **Contact Number:** 9074985753
+- **Programming Language Used:** html
 
 ## 🎨 My Pookalam
 
 ### Description
-[Write a brief description of your Pookalam design, inspiration, or the approach you took]
+🏵️finding our tradition in technology. 🏵️
+🌼a pookalam made with code instead of petals. 🌼
+
 
 ### Preview
 ![My Pookalam](output/pookalam-preview.png)
 *Add more images if you have multiple views or animations*
 
 ### Features
-- [Feature 1 - e.g., "Colorful geometric patterns"]
-- [Feature 2 - e.g., "Interactive elements"]
+Colorful geometric patterns
+
+
 
 ## 🚀 How to Run
 
