@@ -1,7 +1,7 @@
 <img width="2560" height="1440" alt="IMG-20260823-WA0015" src="https://github.com/user-attachments/assets/efd07a05-3f93-48d1-b278-52713389fd07" />
 
 
-# 🌸𝓒𝓸𝓭𝓮 ~ 𝓐 ~ 𝓟𝓸𝓸𝓴𝓪𝓵𝓪𝓶🌸
+# 🌸𝓒𝓸𝓭𝓮 ~ 𝓐 ~ 𝓟𝓸𝓸𝓴𝓪𝓵𝓪𝓶🌸 
 ### *Welcome to 𝓒𝓸𝓭𝓮 ~ 𝓐 ~ 𝓟𝓸𝓸𝓴𝓪𝓵𝓪𝓶, a creative coding challenge where tradition meets technology! 🌼*
 
 ---
