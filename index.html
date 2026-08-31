@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Onam Pookalam 🌸</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: #fff1b8;
+    font-family: Georgia, serif;
+}
+
+h1 {
+    color: #8b1e0f;
+    margin-bottom: 20px;
+    text-shadow: 1px 1px white;
+}
+
+/* Pookalam */
+.pookalam {
+    position: relative;
+    width: 360px;
+    height: 360px;
+    border-radius: 50%;
+    padding: 18px;
+
+    background:
+        radial-gradient(circle,
+        #fffde7 0 7%,
+        #ffd740 7% 14%,
+        #e53935 14% 22%,
+        #ffca28 22% 30%,
+        #43a047 30% 38%,
+        #ff8f00 38% 47%,
+        #fdd835 47% 57%,
+        #d84315 57% 67%,
+        #ffca28 67% 77%,
+        #c62828 77% 88%,
+        #fbc02d 88% 100%);
+
+    border: 10px solid #795548;
+
+    box-shadow:
+        0 0 0 5px #e0a72f,
+        0 15px 35px rgba(0,0,0,.3);
+}
+
+/* Lotus petals */
+.lotus {
+    position: absolute;
+    width: 62px;
+    height: 105px;
+    left: 50%;
+    top: 50%;
+
+    transform-origin: 50% 100%;
+    transform:
+        translate(-50%, -100%)
+        rotate(var(--angle));
+
+    border-radius: 50% 50% 45% 45%;
+
+    background:
+        linear-gradient(
+            90deg,
+            #b71c1c,
+            #ff5722,
+            #ffc107
+        );
+
+    border: 3px solid #fff3b0;
+
+    box-shadow:
+        inset 4px 0 7px rgba(255,255,255,.4),
+        inset -4px 0 7px rgba(80,0,0,.3);
+}
+
+/* Eight petals */
+.lotus:nth-child(1) { --angle: 0deg; }
+.lotus:nth-child(2) { --angle: 45deg; }
+.lotus:nth-child(3) { --angle: 90deg; }
+.lotus:nth-child(4) { --angle: 135deg; }
+.lotus:nth-child(5) { --angle: 180deg; }
+.lotus:nth-child(6) { --angle: 225deg; }
+.lotus:nth-child(7) { --angle: 270deg; }
+.lotus:nth-child(8) { --angle: 315deg; }
+
+/* Center flower */
+.center {
+    position: absolute;
+    width: 105px;
+    height: 105px;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+
+    border-radius: 50%;
+
+    background:
+        radial-gradient(circle,
+        #fff 0 8%,
+        #ffe082 9% 22%,
+        #ff9800 23% 42%,
+        #e53935 43% 63%,
+        #8b0000 64% 100%);
+
+    border: 6px solid #fff5c7;
+
+    box-shadow:
+        inset 0 0 15px rgba(0,0,0,.25),
+        0 0 18px rgba(255,180,0,.7);
+
+    z-index: 5;
+}
+
+/* Lamp */
+.lamp {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 45px;
+    z-index: 10;
+    filter: drop-shadow(0 0 8px #ff9800);
+}
+
+/* Small flowers */
+.flower {
+    position: absolute;
+    width: 13px;
+    height: 13px;
+    border-radius: 50%;
+    background: #fff176;
+
+    box-shadow:
+        0 -11px #e53935,
+        0 11px #e53935,
+        11px 0 #ff9800,
+        -11px 0 #ff9800;
+
+    z-index: 8;
+}
+
+.f1 { left: 75px; top: 75px; }
+.f2 { right: 75px; top: 75px; }
+.f3 { left: 75px; bottom: 75px; }
+.f4 { right: 75px; bottom: 75px; }
+
+.message {
+    margin-top: 20px;
+    text-align: center;
+    color: #8b1e0f;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.sub {
+    margin-top: 7px;
+    color: #5d4037;
+    font-size: 14px;
+}
+
+@media (max-width: 450px) {
+    .pookalam {
+        width: 310px;
+        height: 310px;
+    }
+
+    .lotus {
+        width: 52px;
+        height: 88px;
+    }
+
+    .center {
+        width: 88px;
+        height: 88px;
+    }
+
+    .lamp {
+        font-size: 38px;
+    }
+
+    h1 {
+        font-size: 27px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<h1>🌼 Beautiful Onam Pookalam 🌼</h1>
+
+<div class="pookalam">
+
+    <!-- Lotus petals -->
+    <div class="lotus"></div>
+    <div class="lotus"></div>
+    <div class="lotus"></div>
+    <div class="lotus"></div>
+    <div class="lotus"></div>
+    <div class="lotus"></div>
+    <div class="lotus"></div>
+    <div class="lotus"></div>
+
+    <!-- Center -->
+    <div class="center"></div>
+
+    <!-- Nilavilakku -->
+    <div class="lamp">🪔</div>
+
+    <!-- Flower decorations -->
+    <div class="flower f1"></div>
+    <div class="flower f2"></div>
+    <div class="flower f3"></div>
+    <div class="flower f4"></div>
+
+</div>
+
+<div class="message">
+    🌸 ഓണാശംസകൾ 🌸
+</div>
+
+<div class="sub">
+    Happy Onam • Celebrate with Flowers & Happiness
+</div>
+
+</body>
+</html>
